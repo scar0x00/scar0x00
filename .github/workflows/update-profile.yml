@@ -46,7 +46,7 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#C7F36B&color_dots=#162223,#24402D,#3F7338,#7FB94C,#C7F36B
 
       - name: Publish live SVGs to the output branch
-        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: output
           build_dir: dist
